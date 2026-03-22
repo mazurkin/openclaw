@@ -1,0 +1,7 @@
+startup_message off
+caption always
+caption string '%{wb}[%H]: %{wb}%-w%?%F%{by}%?%n %t%{-}%+w %= %{wb}[ %l ][ %c:%s ]'
+hardstatus off
+shell /bin/bash
+defscrollback 65536
+
